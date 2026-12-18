@@ -10,11 +10,11 @@
 .features-icon-wrap {
   display: flex;
   justify-content: center;
+  align-items: center;
+  height: 112px;
   margin-bottom: 8px;
-  padding-top: 23px;
-  padding-bottom: 23px;
   background-color: #f4f4fd;
-  border: 1px solid rgba(46, 47, 66, 0.4);
+  border: 1px solid #8e8f99;
   border-radius: 4px;
 }
 

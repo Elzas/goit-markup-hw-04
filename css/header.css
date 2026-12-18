@@ -24,7 +24,7 @@
 .header-logo {
   margin-right: 76px;
   padding-top: 24px;
-  padding-bottom: 23px;
+  padding-bottom: 24px;
 }
 
 .nav-list {
@@ -36,7 +36,7 @@
   position: relative;
   display: block;
   padding-top: 24px;
-  padding-bottom: 23px;
+  padding-bottom: 24px;
   font-weight: 500;
   font-size: 16px;
   line-height: 1.5;
@@ -73,7 +73,7 @@
 .contacts-link {
   display: block;
   padding-top: 24px;
-  padding-bottom: 23px;
+  padding-bottom: 24px;
   font-style: normal;
   font-size: 16px;
   line-height: 1.5;
